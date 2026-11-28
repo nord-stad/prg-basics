@@ -1,0 +1,13 @@
+{
+    "name": "Barbara",
+    "age": 21,
+    "student": true,
+    "interests": [
+        "reading",
+        "swimming"
+    ],
+    "address": {
+        "city": "Kraków",
+        "zip": "30-001"
+    }
+}
